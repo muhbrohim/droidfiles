@@ -1,0 +1,21 @@
+# Default: let git auto-handle, but force LF for everything that runs on
+# Android/Linux. This repo is authored on Windows and consumed on Termux.
+* text=auto eol=lf
+
+*.sh        text eol=lf
+*.bash      text eol=lf
+*.vim       text eol=lf
+*.md        text eol=lf
+*.txt       text eol=lf
+.bashrc     text eol=lf
+.vimrc      text eol=lf
+.bash_profile text eol=lf
+.profile    text eol=lf
+
+# Binary
+*.png       binary
+*.jpg       binary
+*.gif       binary
+*.ico       binary
+*.ttf       binary
+*.otf       binary

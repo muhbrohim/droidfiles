@@ -1,0 +1,32 @@
+# Per-machine private overrides
+**/*.local
+**/*.local.*
+**/.bashrc.local
+**/.vimrc.local
+
+# Secrets
+**/secrets.*
+**/*.env
+**/*.env.*
+**/*.key
+**/*.pem
+**/*.pfx
+**/*.p12
+**/*.crt
+**/id_rsa*
+
+# Backups
+*.bak
+pkglist.installed.txt.bak
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs
+*.log

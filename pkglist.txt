@@ -1,0 +1,35 @@
+# Termux packages -- installed via `pkg install` by install.sh.
+# Blank lines and # comments are ignored.
+
+# Core
+git
+vim
+curl
+wget
+openssh
+which
+tar
+unzip
+zip
+jq
+
+# CLI quality of life
+fzf
+ripgrep
+fd
+bat
+zoxide
+eza
+less
+tree
+
+# Termux integration (clipboard, notifications, etc.)
+termux-api
+
+# Optional heavier additions -- uncomment if you want them.
+# yazi
+# tmux
+# nodejs
+# python
+# golang
+# rust
